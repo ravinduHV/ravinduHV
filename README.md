@@ -8,15 +8,16 @@
 ### 🔹 Expertise  
 - Software Development  
 - Embedded Systems  
-- IoT  
+- IoT
+- Cryptography
 - Web Development
 - Arduino Robotics
 
 ### 🔹 Tech Stack  
-- **Languages:** Python | C | C++ | Java | JavaScript  
+- **Languages:** Python | C | Embedded C | C++ | Java | JavaScript | Dart 
 - **Frameworks & Tools:** Django | Flask | FastAPI | MERN | NetBeans | Gradle  
-- **Databases:** MySQL | SQLite3 | Firebase  
-- **Platforms & Tools:** Linux | Git | Kafka | Jira Automation | Arduino | Robotics  
+- **Databases:** MySQL | SQLite3 | Firebase | MongoDB 
+- **Platforms & Tools:** Linux | Git | Kafka | Jira Automation | Arduino | Robotics | Docker | Kubernetes | MQTT | ESP32  
 
 I thrive on solving complex problems and am always eager to explore new technologies.  
 
