@@ -5,27 +5,69 @@
 
 > I'm a **Computer Engineering undergraduate** interested in bridging **embedded hardware, robotics, and IoT systems** with **full-stack web, mobile, and high-performance computing**. I have experience working across embedded firmware, real-time audio and wireless streaming, indoor localization, reinforcement-learning-based robot control, cross-platform mobile apps, and web platforms.
 
-### 🔹 Experience & Areas of Focus
+### 🔹 Areas of Experience
 
-- **Embedded Systems, IoT & Audio/Wireless Firmware:** I have experience working on peripheral drivers, BLE Audio, Wi-Fi audio streaming, Over-The-Air (OTA) firmware updates, real-time MQTT/WebSocket telemetry, and microcontroller-based robotics.
-- **Robotics, Control & Indoor Localization:** I have experience working on autonomous robotics, reinforcement learning for robot control, and indoor positioning/localization using Wi-Fi RTT (IEEE 802.11 FTM), BLE, and IMU sensor fusion.
-- **High-Performance & Edge Computing:** I have experience working on parallel and distributed processing, embedded Linux/Raspberry Pi environments, and latency-critical computing workloads.
-- **Full-Stack Web Development:** I have experience working on responsive web applications, Progressive Web Apps (PWAs), and backend APIs using modern JavaScript/TypeScript and Python frameworks.
-- **Mobile Application Development:** I have experience working on cross-platform mobile apps with real-time connectivity, offline-first local storage, cloud authentication, and hardware integration.
-- **Simulation & Applied Computing:** I have experience working on route and scheduling optimization, system simulations, and signal-processing experiments.
+- **Embedded Systems, IoT & Audio/Wireless Firmware:** Developing peripheral drivers, BLE Audio, Wi-Fi audio streaming, Over-The-Air (OTA) firmware updates, real-time MQTT/WebSocket telemetry, and microcontroller-based robotics.
+- **Robotics, Control & Indoor Localization:** Exploring autonomous robotics, reinforcement learning for robot control, and indoor positioning using Wi-Fi RTT (IEEE 802.11 FTM), BLE, and IMU sensor fusion.
+- **High-Performance & Edge Computing:** Working with parallel and distributed processing, embedded Linux/Raspberry Pi environments, and latency-critical computing workloads.
+- **Full-Stack Web Development:** Building responsive web applications, Progressive Web Apps (PWAs), and backend APIs using modern JavaScript/TypeScript and Python frameworks.
+- **Mobile Application Development:** Creating cross-platform mobile apps with real-time connectivity, offline-first local storage, cloud authentication, and hardware integration.
+- **Simulation & Applied Computing:** Implementing route and scheduling optimization, system simulations, and signal-processing experiments.
 
 ### 🔹 Tech Stack
-- **Embedded, Robotics & Hardware:** C | Embedded C | C++ | ESP32 / ESP32-S3 | nRF5340 | STM32 | Raspberry Pi | PlatformIO | ESP-IDF | Arduino | I2S | BLE | Wi-Fi RTT/FTM | MQTT | WebSockets
-- **Web & Backend:** TypeScript | JavaScript | Python | Next.js | React | Node.js | Django | Flask | FastAPI | Docker | Kafka | Gradle
-- **Mobile:** Flutter | Dart | Android
-- **Databases:** MySQL | SQLite3 | Firebase | MongoDB
-- **Tools, HPC & Research:** Linux | Git | Reinforcement Learning | Sensor Fusion | Google OR-Tools | GNU Radio | Jira
+
+**Embedded, Robotics & Hardware**  
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32%20%2F%20S3-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![nRF5340](https://img.shields.io/badge/nRF5340-00A9CE?style=flat-square&logo=nordicsemiconductor&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=flat-square&logo=platformio&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Bluetooth](https://img.shields.io/badge/BLE%20Audio-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
+**Web & Backend**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+
+**Mobile**  
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+
+**Databases**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Tools, HPC & Research**  
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GNU Radio](https://img.shields.io/badge/GNU%20Radio-FF6905?style=flat-square&logo=gnuradio&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![OR-Tools](https://img.shields.io/badge/Google%20OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white)
+![Reinforcement Learning](https://img.shields.io/badge/Reinforcement%20Learning-4B0082?style=flat-square)
+![Sensor Fusion](https://img.shields.io/badge/Wi--Fi%20RTT%20%7C%20Sensor%20Fusion-1F425F?style=flat-square)
 
 I enjoy solving practical engineering problems and continuously learning new technologies.
 
 🚀 **Open to collaborations and exciting opportunities!**
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravinduHV&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact">
-<img src="https://github-readme-stats.vercel.app/api?username=ravinduHV&show_icons=true&locale=en">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ravinduHV&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact">
+<img src="https://github-stats-extended.vercel.app/api?username=ravinduHV&show_icons=true&locale=en">
 <!--img src="https://github-contributor-stats.vercel.app/api?username=ravinduHV&limit=5&theme=dark&combine_all_yearly_contributions=true">-->
-<img src="https://github-profile-trophy.vercel.app/?username=ravinduHV&theme=radical&no-frame=false&no-bg=true&margin-w=4">
+<img src="https://trophy.ryglcloud.net/?username=ravinduHV&theme=radical&no-frame=false&no-bg=true&margin-w=4">
