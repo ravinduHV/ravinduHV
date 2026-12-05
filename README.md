@@ -8,7 +8,7 @@
 ### 🔹 Areas of Experience
 
 - **Embedded Systems, IoT & Audio/Wireless Firmware:** Developing peripheral drivers, BLE Audio, Wi-Fi audio streaming, Over-The-Air (OTA) firmware updates, real-time MQTT/WebSocket telemetry, and microcontroller-based robotics.
-- **Robotics, Control & Indoor Localization:** Exploring autonomous robotics, reinforcement learning for robot control, and indoor positioning using Wi-Fi RTT (IEEE 802.11 FTM), BLE, and IMU sensor fusion.
+- **Robotics, Control & Indoor Localization:** Exploring autonomous robotics, reinforcement learning for robot control with NVIDIA Isaac Lab, and indoor positioning using Wi-Fi RTT (IEEE 802.11 FTM), BLE, and IMU sensor fusion.
 - **High-Performance & Edge Computing:** Working with parallel and distributed processing, embedded Linux/Raspberry Pi environments, and latency-critical computing workloads.
 - **Full-Stack Web Development:** Building responsive web applications, Progressive Web Apps (PWAs), and backend APIs using modern JavaScript/TypeScript and Python frameworks.
 - **Mobile Application Development:** Creating cross-platform mobile apps with real-time connectivity, offline-first local storage, cloud authentication, and hardware integration.
@@ -60,6 +60,7 @@
 ![GNU Radio](https://img.shields.io/badge/GNU%20Radio-FF6905?style=flat-square&logo=gnuradio&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![OR-Tools](https://img.shields.io/badge/Google%20OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white)
+![NVIDIA Isaac Lab](https://img.shields.io/badge/NVIDIA%20Isaac%20Lab-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Reinforcement Learning](https://img.shields.io/badge/Reinforcement%20Learning-4B0082?style=flat-square)
 ![Sensor Fusion](https://img.shields.io/badge/Wi--Fi%20RTT%20%7C%20Sensor%20Fusion-1F425F?style=flat-square)
 
