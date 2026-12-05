@@ -7,7 +7,7 @@
 
 ### 🔹 Areas of Experience
 
-- **Embedded Systems, IoT & Audio/Wireless Firmware:** Developing peripheral drivers, BLE Audio, Wi-Fi audio streaming, Over-The-Air (OTA) firmware updates, real-time MQTT/WebSocket telemetry, and microcontroller-based robotics.
+- **Embedded Systems, IoT & Audio/Wireless Firmware:** Developing peripheral drivers, FreeRTOS and Zephyr RTOS firmware, BLE Audio (LC3) and BLE GATT/sensor stacks, I2S audio codec integration, Wi-Fi audio streaming, Over-The-Air (OTA/OAD) firmware updates, real-time MQTT/WebSocket telemetry, and microcontroller-based robotics.
 - **Robotics, Control & Indoor Localization:** Exploring autonomous robotics, reinforcement learning for robot control with NVIDIA Isaac Lab, and indoor positioning using Wi-Fi RTT (IEEE 802.11 FTM), BLE, and IMU sensor fusion.
 - **High-Performance & Edge Computing:** Working with parallel and distributed processing, embedded Linux/Raspberry Pi environments, and latency-critical computing workloads.
 - **Full-Stack Web Development:** Building responsive web applications, Progressive Web Apps (PWAs), and backend APIs using modern JavaScript/TypeScript and Python frameworks.
@@ -22,6 +22,9 @@
 ![ESP32](https://img.shields.io/badge/ESP32%20%2F%20S3-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![nRF5340](https://img.shields.io/badge/nRF5340-00A9CE?style=flat-square&logo=nordicsemiconductor&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![TI CC2340R5](https://img.shields.io/badge/TI%20CC2340R5-CC0000?style=flat-square&logo=texasinstruments&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-009688?style=flat-square)
+![Zephyr RTOS](https://img.shields.io/badge/Zephyr%20RTOS-7829FF?style=flat-square&logo=zephyr&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=flat-square&logo=platformio&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
