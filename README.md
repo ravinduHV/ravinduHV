@@ -1,20 +1,30 @@
 # Vimarshana Herath
 
-### 🚀 Computer Engineering Undergraduate | Software & Embedded Systems Developer
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=false&vCenter=true&width=650&lines=Computer+Engineering+Undergraduate;Embedded+%26+IoT+Firmware+Developer;Robotics%2C+RL+%26+Edge+AI+Builder;Full-Stack+Web+%26+Mobile+Developer)](https://github.com/ravinduHV)
+
 ##### Faculty of Engineering | University of Sri Jayewardenepura
+
+[![GitHub followers](https://img.shields.io/github/followers/ravinduHV?style=flat-square&logo=github&label=Follow&color=181717)](https://github.com/ravinduHV)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/ravinduHV/Vimarshana_Herath)
 
 > I'm a **Computer Engineering undergraduate** interested in bridging **embedded hardware, robotics, and IoT systems** with **full-stack web, mobile, and high-performance computing**. I have experience working across embedded firmware, real-time audio and wireless streaming, indoor localization, reinforcement-learning-based robot control, cross-platform mobile apps, and web platforms.
 
-### 🔹 Areas of Experience
+<details open>
+<summary><b>🔹 Areas of Experience</b> <i>(click to toggle)</i></summary>
 
-- **Embedded Systems, IoT & Audio/Wireless Firmware:** Developing peripheral drivers, FreeRTOS and Zephyr RTOS firmware, BLE Audio (LC3) and BLE GATT/sensor stacks, I2S audio codec integration, Wi-Fi audio streaming, Over-The-Air (OTA/OAD) firmware updates, real-time MQTT/WebSocket telemetry, and microcontroller-based robotics.
+
+- **Embedded Systems, IoT & Audio/Wireless Firmware:** Developing peripheral drivers, FreeRTOS and Zephyr RTOS firmware, BLE Audio (LC3) and BLE GATT/sensor stacks, I2S audio codec integration, Wi-Fi audio streaming, secure Over-The-Air (OTA/OAD) firmware updates, Edge AI/TinyML model deployment, real-time MQTT/WebSocket telemetry, and microcontroller-based robotics.
+- **RF, Wireless & Signal Processing:** Working with LoRa/RF systems, antenna impedance matching using Smith charts and VNA characterization, and Software-Defined Radio (SDR) signal capture and analysis.
 - **Robotics, Control & Indoor Localization:** Exploring autonomous robotics, reinforcement learning for robot control with NVIDIA Isaac Lab, and indoor positioning using Wi-Fi RTT (IEEE 802.11 FTM), BLE, and IMU sensor fusion.
-- **High-Performance & Edge Computing:** Working with parallel and distributed processing, embedded Linux/Raspberry Pi environments, and latency-critical computing workloads.
+- **High-Performance & Edge Computing:** Working with GPU programming (CUDA) and NVIDIA GPU architecture, parallel and distributed processing, embedded Linux/Raspberry Pi environments, and latency-critical computing workloads.
 - **Full-Stack Web Development:** Building responsive web applications, Progressive Web Apps (PWAs), and backend APIs using modern JavaScript/TypeScript and Python frameworks.
 - **Mobile Application Development:** Creating cross-platform mobile apps with real-time connectivity, offline-first local storage, cloud authentication, and hardware integration.
 - **Simulation & Applied Computing:** Implementing route and scheduling optimization, system simulations, and signal-processing experiments.
 
-### 🔹 Tech Stack
+</details>
+
+<details open>
+<summary><b>🔹 Tech Stack</b> <i>(click to toggle)</i></summary>
 
 **Embedded, Robotics & Hardware**  
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
@@ -30,6 +40,7 @@
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Bluetooth](https://img.shields.io/badge/BLE%20Audio-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![LoRa](https://img.shields.io/badge/LoRa%20%2F%20RF%20Matching-0077B5?style=flat-square)
 ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
 **Web & Backend**  
@@ -63,9 +74,13 @@
 ![GNU Radio](https://img.shields.io/badge/GNU%20Radio-FF6905?style=flat-square&logo=gnuradio&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![OR-Tools](https://img.shields.io/badge/Google%20OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white)
+![NVIDIA CUDA](https://img.shields.io/badge/CUDA%20%2F%20GPU-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![NVIDIA Isaac Lab](https://img.shields.io/badge/NVIDIA%20Isaac%20Lab-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Reinforcement Learning](https://img.shields.io/badge/Reinforcement%20Learning-4B0082?style=flat-square)
+![Edge AI](https://img.shields.io/badge/Edge%20AI%20%2F%20TinyML-00B4D8?style=flat-square)
 ![Sensor Fusion](https://img.shields.io/badge/Wi--Fi%20RTT%20%7C%20Sensor%20Fusion-1F425F?style=flat-square)
+
+</details>
 
 I enjoy solving practical engineering problems and continuously learning new technologies.
 
@@ -73,5 +88,6 @@ I enjoy solving practical engineering problems and continuously learning new tec
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ravinduHV&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact">
 <img src="https://github-stats-extended.vercel.app/api?username=ravinduHV&show_icons=true&locale=en">
+<img src="https://streak-stats.demolab.com?user=ravinduHV&theme=dark&hide_border=false">
 <!--img src="https://github-contributor-stats.vercel.app/api?username=ravinduHV&limit=5&theme=dark&combine_all_yearly_contributions=true">-->
 <img src="https://trophy.ryglcloud.net/?username=ravinduHV&theme=radical&no-frame=false&no-bg=true&margin-w=4">
