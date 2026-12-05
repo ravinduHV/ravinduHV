@@ -1,13 +1,13 @@
 # Vimarshana Herath
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=false&vCenter=true&width=650&lines=Computer+Engineering+Undergraduate;Embedded+%26+IoT+Firmware+Developer;Robotics%2C+RL+%26+Edge+AI+Builder;Full-Stack+Web+%26+Mobile+Developer)](https://github.com/ravinduHV)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=false&vCenter=true&width=650&lines=Embedded%2C+IoT+%26+Robotics+Developer;Full-Stack+Web+%26+Mobile+Engineer;BLE+Audio%2C+RTOS+%26+Edge+AI+Systems;CUDA%2C+RF+%26+Localization+Research)](https://github.com/ravinduHV)
 
 ##### Faculty of Engineering | University of Sri Jayewardenepura
 
 [![GitHub followers](https://img.shields.io/github/followers/ravinduHV?style=flat-square&logo=github&label=Follow&color=181717)](https://github.com/ravinduHV)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/ravinduHV/Vimarshana_Herath)
 
-> I'm a **Computer Engineering undergraduate** interested in bridging **embedded hardware, robotics, and IoT systems** with **full-stack web, mobile, and high-performance computing**. I have experience working across embedded firmware, real-time audio and wireless streaming, indoor localization, reinforcement-learning-based robot control, cross-platform mobile apps, and web platforms.
+> I work across **Computer Engineering**, bridging **embedded hardware, robotics, and IoT systems** with **full-stack web, mobile, and high-performance computing**. I have experience working across embedded firmware, real-time audio and wireless streaming, indoor localization, reinforcement-learning-based robot control, cross-platform mobile apps, and web platforms.
 
 <details open>
 <summary><b>🔹 Areas of Experience</b> <i>(click to toggle)</i></summary>
@@ -20,6 +20,9 @@
 - **Full-Stack Web Development:** Building responsive web applications, Progressive Web Apps (PWAs), and backend APIs using modern JavaScript/TypeScript and Python frameworks.
 - **Mobile Application Development:** Creating cross-platform mobile apps with real-time connectivity, offline-first local storage, cloud authentication, and hardware integration.
 - **Simulation & Applied Computing:** Implementing route and scheduling optimization, system simulations, and signal-processing experiments.
+
+#### 3. Supporting Research & Applied Computing
+- Exploring **GPU programming (CUDA)** and NVIDIA GPU architectures, **indoor localization** (Wi-Fi RTT / IEEE 802.11 FTM, BLE, IMU sensor fusion), and **route/scheduling optimization** (`Google OR-Tools`).
 
 </details>
 
